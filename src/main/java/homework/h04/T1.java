@@ -1,5 +1,7 @@
 package homework.h04;
 
+import java.util.Arrays;
+
 // https://leetcode.com/problems/maximum-product-difference-between-two-pairs/
 class T1 {
     public int maxProductDifference(int[] nums) {
