@@ -2,6 +2,10 @@ package homework.h02;
 
 // https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/
 public class T2 {
+    public int differenceOfSums(int i, int i1) {
+        return 0;
+    }
+
     class Solution {
         public int differenceOfSums(int n, int m) {
             int num1 = 0;
