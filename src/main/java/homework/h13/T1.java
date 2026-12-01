@@ -1,5 +1,6 @@
 package homework.h13;
 
+//https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/description/
 
 public class T1 {
 

@@ -2,6 +2,7 @@ package homework.h13;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
+//https://leetcode.com/problems/implement-queue-using-stacks/description/
 public class T2 {
         private Deque<Integer> in;
         private Deque<Integer> out;
